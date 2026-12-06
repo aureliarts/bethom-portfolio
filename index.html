@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeThom</title>
+    <meta name="description"
+        content="Découvrez le portfolio de Thomas, graphiste freelance spécialisé en design, création d’interfaces et communication visuelle.">
+    <link rel="icon" href="assets/images/icone.ico">
+    <link rel="stylesheet" href="styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+
+
+    <!-- ********* NAVIGATION ********* -->
+
+    <nav>
+        <a href="index.html" id="logo">BeThom</a>
+
+        <div id="nav-links">
+            <a class="nav-link" href="#accueil">Accueil</a>
+            <a class="nav-link" href="#articles">Blog</a>
+            <a class="nav-link" href="#portfolio">Portfolio</a>
+            <a class="nav-link" href="#contact">Contact</a>
+        </div>
+
+        <button id="menu-button" type="button" aria-label="Menu de navigation" aria-expanded="false"
+            aria-controls="nav-links">
+
+            <img src="assets/images/menu.png" alt="">
+
+        </button>
+
+    </nav>
+
+
+    <!-- ********* PRESENTATION ********* -->
+
+    <header id="accueil">
+
+        <div id="header-text">
+            <h1>Hi, Je suis Thomas, Graphiste </h1>
+            <p id="subtitle">Passionné par le code et le design, j’aide les entreprises et les créateurs à développer
+                des sites modernes, performants et adaptés à leurs besoins. Mon objectif est de transformer vos idées en
+                expériences numériques fluides et efficaces.</p>
+            <a href="assets/images/documents/cv-thomas.pdf" id="btn-cv" download>Télécharger mon CV</a>
+
+        </div>
+
+        <div>
+            <img src="assets/images/portrait.png" alt="Portrait Thomas" id="portrait">
+        </div>
+    </header>
+
+
+    <!-- ********* ARTICLES ********* -->
+
+    <section id="articles">
+        <div id="articles-block">
+            <h2>Articles recents</h2>
+            <a href="#" id="View-all">View all</a>
+
+        </div>
+
+        <div id="articles-block2">
+            <article class="article-card">
+                <h3>Créer un design system à partir de zéro</h3>
+
+                <div class="article-info">
+                    <time datetime="2020-02-12">12 Feb 2020</time>
+                    <span>|</span>
+                    <span>Design, Pattern</span>
+                </div>
+                <p>Dans cet article, je partage mon approche pour mettre en place un design system clair et efficace,
+                    afin de garantir la cohérence visuelle d’un projet digital.</p>
+            </article>
+
+            <article class="article-card article-card2">
+                <h3>Créer des icônes pixel perfect dans Figma</h3>
+
+                <div class="article-info">
+                    <time datetime="2020-02-12">12 Feb 2020</time>
+                    <span>|</span>
+                    <span>Figma, Icon Design</span>
+                </div>
+
+                <p>Découvrez mes techniques pour concevoir des icônes nettes et précises dans Figma, adaptées aussi bien
+                    au web qu’aux applications mobiles.</p>
+
+            </article>
+        </div>
+    </section>
+
+
+    <!-- ********* PORTFOLIO ********* -->
+
+    <section id="portfolio">
+        <h2>Travaux en vedette</h2>
+
+        <article class="portfolio-card">
+            <img src="assets/images/image1.png" alt="Interface de tableau de bord bleu nuit" class="portfolio-image">
+            <div class="portfolio-text">
+                <h3>Design de tableaux de bord</h3>
+                <div class="portfolio-info">
+                    <span class="portfolio-year">2020</span>
+                    <span class="portfolio-category">Dashboard</span>
+                </div>
+
+                <p>Un projet de conception d’interface utilisateur pour une plateforme de gestion. L’objectif était
+                    de proposer un tableau de bord intuitif et esthétique.</p>
+
+            </div>
+        </article>
+
+        <hr class="portfolio-line portfolio-line1">
+
+        <article class="portfolio-card portfolio-card2">
+            <img src="assets/images/image2.png" alt="Portrait illustré aux couleurs vives sur fond orange"
+                class="portfolio-image">
+
+            <div class="portfolio-text">
+                <h3>Portraits vibrants de 2020</h3>
+
+                <div class="portfolio-info">
+                    <span class="portfolio-year">2018</span>
+                    <span class="portfolio-category">Illustration</span>
+                </div>
+
+                <p>Série d’illustrations numériques réalisées avec une palette de couleurs audacieuses, explorant
+                    l’identité et l’émotion à travers le portrait.</p>
+
+            </div>
+        </article>
+
+        <hr class="portfolio-line portfolio-line2">
+
+        <article class="portfolio-card portfolio-card3">
+            <img src="assets/images/image3.png" alt="Caractère typographique malayalam sur fond sombre"
+                class="portfolio-image">
+
+            <div class="portfolio-text">
+                <h3>36 jours de typographie</h3>
+
+                <div class="portfolio-info">
+                    <span class="portfolio-year">2018</span>
+                    <span class="portfolio-category">Typography</span>
+                </div>
+
+                <p>Un projet créatif consistant à explorer et styliser les caractères de la typographie malayalam à
+                    travers une série de visuels graphiques.</p>
+
+            </div>
+        </article>
+
+        <hr class="portfolio-line portfolio-line3">
+
+    </section>
+
+
+    <!-- ********* CONTACT ********* -->
+
+    <section id="contact">
+        <h2>Me contacter</h2>
+
+        <div id="contact-content">
+            <div id="coordonnees">
+
+                <h3 class="contact-title">Parlons-en</h3>
+                <p id="contact-intro">Vous avez une grande idée ou un projet à développer et besoin d’aide ?
+                    Contactez-moi, je serai ravi d’échanger avec vous et de vous accompagner.</p>
+
+                <h3 class="contact-title">Email</h3>
+                <p id="contact-email">beebs@gmail.com</p>
+
+                <h3 class="contact-title">Socials</h3>
+                <p><a class="socials-link" href="https://www.instagram.com" target="_blank">Instagram</a></p>
+                <p><a class="socials-link" href="https://www.x.com" target="_blank">Twitter</a></p>
+                <p><a class="socials-link" href="https://www.facebook.com" target="_blank">Facebook</a></p>
+            </div>
+
+            <form>
+                <label for="name">Nom</label>
+                <input type="text" name="name" id="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" required>
+
+                <label for="service">Quel service vous intéresse</label>
+                <select name="service" id="service">
+                    <option value="" disabled selected>Select project type</option>
+                    <option value="design">Design</option>
+                    <option value="maquette">Maquette</option>
+                    <option value="typographie">Typographie</option>
+                </select>
+
+                <label for="budget">Budget</label>
+                <select name="budget" id="budget">
+                    <option value="" disabled selected>Select project budget</option>
+                    <option value="0 - 1000€">0 - 1000€</option>
+                    <option value="1000 - 2000€">1000 - 2000€</option>
+                    <option value="2000€ et +">2000€ et +</option>
+
+                </select>
+
+                <label for="message">Message</label>
+                <textarea name="message" id="message" required></textarea>
+
+                <button>Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- ********* FOOTER ********* -->
+
+    <footer>
+        <div id="footer-socials">
+
+            <a href="https://www.facebook.com" target="_blank">
+                <img src="assets/images/facebook.svg" alt="Facebook">
+            </a>
+
+            <a href="https://www.instagram.com" target="_blank">
+                <img src="assets/images/instagram.svg" alt="Instagram">
+            </a>
+
+            <a href="https://www.twitter.com" target="_blank">
+                <img src="assets/images/twitter.svg" alt="Twitter">
+            </a>
+
+            <a href="https://www.linkedin.com" target="_blank">
+                <img src="assets/images/linkedin.svg" alt="LinkedIn">
+            </a>
+
+        </div>
+
+        <p>Copyright ©2020 All rights reserved</p>
+    </footer>
+
+    <script>
+        const bouton = document.getElementById("menu-button");
+        const menu = document.getElementById("nav-links");
+
+        bouton.addEventListener("click", function () {
+            const ouvert = menu.classList.toggle("ouvert");
+            bouton.setAttribute("aria-expanded", ouvert);
+        });
+    </script>
+</body>
+
+</html>
